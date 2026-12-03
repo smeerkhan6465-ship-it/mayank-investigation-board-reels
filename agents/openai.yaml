@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mayank Investigation Board Reels"
+  short_description: "Create Hinglish investigation-board explainer videos"
+  default_prompt: "Use $mayank-investigation-board-reels to plan and build this vertical investigation-board explainer video."
